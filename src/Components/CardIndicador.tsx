@@ -1,4 +1,4 @@
-import "./../styles/CardIndicador.css";
+import "../Styles/CardIndicador.css";
 
 interface CardIndicadorProps {
   titulo: string;
