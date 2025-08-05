@@ -1,0 +1,59 @@
+.grafico-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  border: 1px solid #e5e7eb;
+  margin: 2rem 0 1.25rem 0;
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  max-width: 700px;
+  box-sizing: border-box;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  
+  
+}
+
+/* Título */
+.grafico-card h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: #111827;
+}
+
+/* Subtítulo */
+.grafico-card p {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+/* Wrapper com scroll horizontal em telas pequenas */
+.grafico-scroll-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: #d1d5db transparent;
+}
+
+.grafico-scroll-wrapper::-webkit-scrollbar {
+  height: 6px;
+}
+
+.grafico-scroll-wrapper::-webkit-scrollbar-thumb {
+  background-color: #d1d5db;
+  border-radius: 4px;
+}
+
+/* Centraliza o gráfico em telas maiores e evita scroll horizontal */
+@media (min-width: 768px) {
+  .grafico-scroll-wrapper {
+    display: flex;
+    justify-content: center;
+    overflow-x: hidden;
+  }
+}

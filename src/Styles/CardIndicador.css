@@ -1,0 +1,47 @@
+.card-indicador {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.3rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  font-family: "Segoe UI", sans-serif;
+  font-weight: 300;
+  justify-content: space-between;
+  
+}
+
+.card-indicador:hover {
+  transform: translateY(-2px);
+}
+
+.card-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.card-topo .titulo {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.card-topo .icone {
+  color: #9ca3af;
+}
+
+.card-valor {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.card-variacao {
+  font-size: 0.875rem;
+  color: #10b981;
+}
