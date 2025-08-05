@@ -1,4 +1,4 @@
-import '../Styles/ProdutosMaisVendidos.CSS';
+import '../Styles/ProdutosMaisVendidos.css';
 
 interface Produto {
   nome: string;
